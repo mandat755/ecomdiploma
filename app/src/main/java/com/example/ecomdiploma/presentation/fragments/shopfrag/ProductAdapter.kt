@@ -1,6 +1,5 @@
 package com.example.ecomdiploma.presentation.fragments.shopfrag
 
-import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -40,17 +39,16 @@ class ProductAdapter(
 
         init {
             view.setOnClickListener {
-                val product = productModels[adapterPosition]
-                onItemClickListener(product)
+                //val product = productModels[adapterPosition]
+                val position = bindingAdapterPosition
+                if (position != RecyclerView.NO_POSITION) {
+                    val product = productModels[position]
+                    onItemClickListener(product)
+                }
             }
         }
 
         fun bind(productModel: ProductModel) {
-            Log.d("ProductImage", productModel.images.toString())
-            Log.d("ProductImage2", "${R.drawable.gripboots1}")
-            Log.d("ProductImage2", "${R.drawable.gripboots2}")
-            Log.d("ProductImage2", "${R.drawable.gripboots3}")
-            Log.d("ProductImage2", "${R.drawable.gripboots4}")
             productName.text = productModel.name
             productPrice.text = productModel.price
             if (productModel.images.isNotEmpty()) {
