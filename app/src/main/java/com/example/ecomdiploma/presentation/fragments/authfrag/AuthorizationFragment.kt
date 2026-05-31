@@ -37,7 +37,7 @@ class AuthorizationFragment : Fragment() {
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View? {
-        val themedContext = ContextThemeWrapper(requireContext(), com.google.android.material.R.style.Theme_Material3_Light_NoActionBar)  // Заміни на твій стиль теми
+        val themedContext = ContextThemeWrapper(requireContext(), com.google.android.material.R.style.Theme_Material3_Light_NoActionBar)
 
         val themedInflater = LayoutInflater.from(themedContext)
 

@@ -76,7 +76,7 @@ dependencies {
     implementation("com.google.firebase:firebase-functions")
 
     // Google Sign-In
-    implementation("com.google.android.gms:play-services-auth")
+    implementation("com.google.android.gms:play-services-auth:21.5.0")
 
     // Stripe
     implementation("com.stripe:stripe-android:22.8.1")
@@ -99,7 +99,7 @@ dependencies {
     implementation("androidx.room:room-ktx:2.6.1")
 
     // Ktor
-    implementation("io.ktor:ktor-server-core-jvm:3.0.3")  
+    implementation("io.ktor:ktor-server-core-jvm:3.0.3")
     implementation("io.ktor:ktor-server-netty-jvm:3.0.3")
     implementation("io.ktor:ktor-server-content-negotiation-jvm:3.0.3")
     implementation("io.ktor:ktor-serialization-gson-jvm:3.0.3")
